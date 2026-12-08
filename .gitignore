@@ -1,0 +1,59 @@
+# Maven build output
+target/
+
+# Gradle build output (if used)
+build/
+.gradle/
+
+# IDE files
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Application properties with secrets (if any)
+application-secret.yml
+application-secret.properties
+
+# H2 database files (if file-based)
+*.mv.db
+*.trace.db
+
+# Test reports
+target/surefire-reports/
+target/failsafe-reports/
+
+# Coverage reports
+target/site/jacoco/
+
+# Class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.nar
+
+# IntelliJ IDEA run configurations
+*.run.xml
+
+# Maven wrapper (keep the wrapper itself, but ignore generated)
+.mvn/wrapper/maven-wrapper.jar
